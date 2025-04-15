@@ -1,6 +1,6 @@
 ### Anti-Aircraft (antiaircraft)
 
-* Players: 1-2
+* Players: 2
 
 |  Player | Control | Action |
 | ---- | ---- | --- |
