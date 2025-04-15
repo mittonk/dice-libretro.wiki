@@ -1,5 +1,7 @@
-=== Anti-Aircraft (antiaircraft) ===
-Players: 1-2
+### Anti-Aircraft (antiaircraft)
+
+* Players: 1-2
+
 |  Player | Control | Action |
 | ---- | ---- | --- |
 | 1 | Button 1, 2, 3 | Fire Left Cannon |
