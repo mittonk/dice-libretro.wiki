@@ -5,4 +5,4 @@ First, some existing useful pages that might move to the wiki:
 * [DIP Switches](https://github.com/mittonk/dice-libretro/blob/main/dipswitches.md)
 
 Wiki:
-* Game Controls
+* [Game Controls](https://github.com/mittonk/dice-libretro/wiki/Game-Controls)
