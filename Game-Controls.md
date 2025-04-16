@@ -189,3 +189,79 @@ Players: 1-2
 | 2 | Paddle (vertical) | Move Right Paddle | 
 | 1 | Coin | Insert Coin | 
 | 1 | Start | Start Game | 
+
+### Shark JAWS (sharkjaws)
+
+* Players: 1
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Joystick | Move Diver | 
+| 1 | Coin | Insert Coin | 
+| 1 | Start | Start Game | 
+
+### Space Race (spacerace)
+
+* Players: 2
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Joystick (up-down) | Move Left Rocket | |
+| 2 | Joystick (up-down) | Move Right Rocket | |
+| 1 | Coin | Insert Coin | Broken, scrambles game state -- just press Start |
+| 1 | Start | Start Game | |
+
+### Steeplechase (steeplechase)
+
+* Players: 2, 4, or 6
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Button 1 | Jump (Bobin Robin) | 
+| 1 | Button 1 | Jump (Beetle Bomb) | 
+| 1 | Button 1 | Jump (Ash Can) | 
+| 1 | Button 1 | Jump (Mac's Nag) | 
+| 1 | Button 1 | Jump (Golden Boys) | 
+| 1 | Button 1 | Jump (Crazy Arnold) | 
+| 1 | Coin | Insert Coin | 
+| 2 | Coin | Insert Coin | 
+| 1 | Start | Start Game | 
+
+### Stunt Cycle (stuntcycle)
+
+* Players: 1-2
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Throttle (usually up-down on D-pad) | Adjust Motorcycle Speed | |
+| 1 | Coin | Insert Coin | |
+| 1 | Start | Start 1-Player Game | |
+| 1 | Start | Start 2-Player Game | Use Player 1's controls to play |
+
+
+### TV Basketball (tvbasketball)
+
+* Players: 2 or 4
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Paddle (vertical) | Move Left Striped Player | 
+| 2 | Paddle (vertical) | Move Right Solid Player | 
+| 3 | Paddle (vertical) | Move Right Striped Player | 
+| 4 | Paddle (vertical) | Move Left Solid Player | 
+| 1 | Coin | Insert Coin | 
+| 1 | Start | Start Game | 
+
+### Wipe Out (wipeout)
+
+* Players: 2 or 4
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Paddle (vertical) | Move Left Paddle | 
+| 2 | Paddle (horizontal) | Move Top Paddle | 
+| 3 | Paddle (vertical) | Move Right Paddle | 
+| 4 | Paddle (horizontal) | Move Bottom Paddle | 
+| 1 | Coin | Insert Coin | 
+| 1 | Start | Start Game | 
+
