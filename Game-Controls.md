@@ -142,3 +142,50 @@ Players: 1-2
 | 1 | Button 2 | Flip Right Flipper |
 | 1 | Coin | Insert Coin | 
 | 1 | Start | Start Game / Serve Ball |
+
+### Pong (pong)
+
+* Players: 2
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Paddle (horizontal) | Move Left Paddle | 
+| 2 | Paddle (horizontal) | Move Right Paddle | 
+| 1 | Coin | Insert Coin and Start Game | 
+
+### Pong Doubles (pongdoubles)
+
+* Players: 2 or 4
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Paddle (vertical) | Move Outer Left Paddle | 
+| 2 | Paddle (vertical) | Move Outer Right Paddle | 
+| 3 | Paddle (vertical) | Move Inner Left Paddle | 
+| 4 | Paddle (vertical) | Move Inner Right Paddle | 
+| 1 | Coin | Insert Coin | 
+| 1 | Start | Start Game | 
+
+### Quadrapong (quadrapong)
+
+* Players: 2 or 4
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Paddle (vertical) | Move Left Paddle | 
+| 2 | Paddle (vertical) | Move Right Paddle | 
+| 3 | Paddle (horizontal) | Move Top Paddle | 
+| 4 | Paddle (horizontal) | Move Bottom Paddle | 
+| 1 | Coin | Insert Coin | 
+| 1 | Start | Start Game | 
+
+### Rebound (rebound)
+
+* Players: 2
+
+|  Player | Control | Action | Notes |
+| ---- | ---- | --- | - | 
+| 1 | Paddle (vertical) | Move Left Paddle | 
+| 2 | Paddle (vertical) | Move Right Paddle | 
+| 1 | Coin | Insert Coin | 
+| 1 | Start | Start Game | 
